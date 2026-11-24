@@ -43,6 +43,7 @@ const menu=document.querySelector('.menu');const nav=document.querySelector('.si
   for(const m of matches){for(const s of (m.scorers||[])){
     const mm=s.match(/^(.*?)(?:\s*×\s*(\d+))?(?:\s*\(P\))?\s*$/);
     const name=mm[1].trim(),n=mm[2]?+mm[2]:1;
+    if(/^own goal/i.test(name))continue; // own goals count for the team, not a player
     tally[name]=(tally[name]||0)+n;
   }}
   const top=Object.entries(tally).sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0]));

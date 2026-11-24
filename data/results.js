@@ -19,6 +19,7 @@ window.WFC_RESULTS = [
   { date: "2026-11-08", type: "match", opponent: "Terebinth FC", warriors: 9, opponentScore: 1,
     scorers: ["Adeayo Gbadehan ×3", "Jonathan Makmot ×2", "Precious Ozoh ×2", "Daviddi Mohoney", "Micheal Ilodigwe"] },
   { date: "2026-11-15", type: "match", opponent: "Motions FC", warriors: 3, opponentScore: 1,
-    note: "Game abandoned by Motions FC with 5 minutes remaining. Official result pending.",
-    scorers: ["Lawan Usman", "Adeayo Gbadehan", "Markel Deflorimonte"] }
+    scorers: ["Lawan Usman", "Adeayo Gbadehan", "Markel Deflorimonte"] },
+  { date: "2026-11-22", type: "match", opponent: "Mavericks FC", warriors: 4, opponentScore: 3, venue: "Latrobe Park",
+    scorers: ["Precious Ozoh", "Peter Gansallo", "Own goal", "Bryson Baker"] }
 ];

@@ -38,5 +38,14 @@ window.WFC_NEWS = [
       "The Warriors came out in the second half and took control. Adeayo Gbadehan and Markel Deflorimonte each scored to put Warriors FC 3–1 up.",
       "With five minutes remaining, the Warriors were awarded a penalty after a foul in the box. Motions FC then abandoned the game.",
       "Victory Through Harmony."
+    ] },
+  { date: "2026-11-22", tag: "Match Report", title: "Warriors FC survive a last-kick scare to beat Mavericks FC, 4–3.",
+    body: [
+      "Warriors FC edged Mavericks FC 4–3 at Latrobe Park on Sunday in a hard-fought game that went down to the final kick.",
+      "The Warriors scored first, but Mavericks FC were awarded a penalty and levelled the game. The Warriors responded with a second goal to restore their lead.",
+      "Later, the Warriors were reduced to ten men after a red card. Playing a man down, they still found a third goal. Mavericks FC pulled one back to make it 3–2, and the Warriors answered again with a fourth.",
+      "There was still one more twist. With the last kick of the game, Mavericks FC scored a third goal, but the Warriors held on for the win.",
+      "The Warriors’ goals came from Precious Ozoh, Peter Gansallo and Bryson Baker, along with an own goal.",
+      "Victory Through Harmony."
     ] }
 ];
