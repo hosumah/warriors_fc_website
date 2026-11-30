@@ -47,5 +47,12 @@ window.WFC_NEWS = [
       "There was still one more twist. With the last kick of the game, Mavericks FC scored a third goal, but the Warriors held on for the win.",
       "The Warriors’ goals came from Precious Ozoh, Peter Gansallo and Bryson Baker, along with an own goal.",
       "Victory Through Harmony."
+    ] },
+  { date: "2026-11-29", tag: "Match Report", title: "Warriors FC grind out a 2–1 win over Baltimore Valors.",
+    body: [
+      "Warriors FC came through a tough test against Baltimore Valors at Latrobe Park on Sunday, winning 2–1.",
+      "The Valors came out strong and took the lead in the 21st minute. The Warriors did not let their heads drop. Six minutes later, in the 27th, Peter Gansallo curled a free kick in from the left of the box to level the game.",
+      "The game stayed tight until the 75th minute, when the Warriors strung together seven passes and Lawan Usman finished the move to score the second goal and take the lead.",
+      "Victory Through Harmony."
     ] }
 ];
