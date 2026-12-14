@@ -23,5 +23,8 @@ window.WFC_RESULTS = [
   { date: "2026-11-22", type: "match", opponent: "Mavericks FC", warriors: 4, opponentScore: 3, venue: "Latrobe Park",
     scorers: ["Precious Ozoh", "Peter Gansallo", "Own goal", "Bryson Baker"] },
   { date: "2026-11-29", type: "match", opponent: "Baltimore Valors", warriors: 2, opponentScore: 1, venue: "Latrobe Park",
-    scorers: ["Peter Gansallo", "Lawan Usman"] }
+    scorers: ["Peter Gansallo", "Lawan Usman"] },
+  { date: "2026-12-06", type: "match", opponent: "Bridge Sports", warriors: 1, opponentScore: 7, venue: "Troy Park #2" },
+  { date: "2026-12-13", type: "match", opponent: "Jessup FC", warriors: 5, opponentScore: 0,
+    scorers: ["Adeayo Gbadehan ×2", "Peter Gansallo ×2", "Bryson Baker"] }
 ];

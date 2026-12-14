@@ -54,5 +54,19 @@ window.WFC_NEWS = [
       "The Valors came out strong and took the lead in the 21st minute. The Warriors did not let their heads drop. Six minutes later, in the 27th, Peter Gansallo curled a free kick in from the left of the box to level the game.",
       "The game stayed tight until the 75th minute, when the Warriors strung together seven passes and Lawan Usman finished the move to score the second goal and take the lead.",
       "Victory Through Harmony."
+    ] },
+  { date: "2026-12-06", tag: "Match Report", title: "Bridge Sports hand Warriors FC a heavy defeat, 7–1.",
+    body: [
+      "Warriors FC suffered their heaviest defeat of the season on Sunday, losing 7–1 to Bridge Sports at Troy Park #2.",
+      "It was a difficult afternoon from start to finish, and Bridge Sports took full advantage. The result is the Warriors’ second loss of the campaign.",
+      "The group will take the lessons from this one, regroup and look to respond in the next game.",
+      "Victory Through Harmony."
+    ] },
+  { date: "2026-12-13", tag: "Match Report", title: "Warriors FC finish 2nd in the league with a 5–0 win over Jessup FC.",
+    body: [
+      "Warriors FC bounced back in style on Sunday, beating Jessup FC 5–0 to finish second in the league.",
+      "Adeayo Gbadehan and Peter Gansallo each scored twice, and Bryson Baker added the fifth, as the Warriors put the heavy defeat of the week before firmly behind them.",
+      "A clean sheet, five goals and a second-place finish: a strong way to close out the regular season.",
+      "Victory Through Harmony."
     ] }
 ];
