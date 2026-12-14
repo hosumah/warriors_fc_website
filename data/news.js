@@ -58,7 +58,7 @@ window.WFC_NEWS = [
   { date: "2026-12-06", tag: "Match Report", title: "Bridge Sports hand Warriors FC a heavy defeat, 7–1.",
     body: [
       "Warriors FC suffered their heaviest defeat of the season on Sunday, losing 7–1 to Bridge Sports at Troy Park #2.",
-      "It was a difficult afternoon from start to finish, and Bridge Sports took full advantage. The result is the Warriors’ second loss of the campaign.",
+      "It was a difficult afternoon from start to finish, and Bridge Sports took full advantage. The Warriors’ lone goal came from Lawan Usman, but it was not enough, and the result is their second loss of the campaign.",
       "The group will take the lessons from this one, regroup and look to respond in the next game.",
       "Victory Through Harmony."
     ] },
