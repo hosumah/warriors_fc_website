@@ -174,3 +174,11 @@ footer{padding:30px 7vw;gap:20px;flex-direction:column}
 .sc-bar i{display:block;height:100%;background:var(--red);border-radius:3px}
 .sc-goals{font-family:'Barlow Condensed';font-size:26px;text-align:right}
 @media(max-width:800px){.scorer-list li{grid-template-columns:28px 1fr 60px 30px;gap:10px;font-size:13px}}
+
+/* Hero team photo (replaces crest) */
+.hero{grid-template-columns:minmax(0,1fr);row-gap:56px}
+.hero-mark{height:auto;display:block}
+.hero-mark::before{display:none}
+.hero-mark img{display:block;width:100%;height:auto;border-radius:10px;filter:none;box-shadow:0 30px 60px -20px rgba(74,44,20,.35)}
+@media (max-width:900px){.hero h1{font-size:clamp(48px,15.5vw,96px)}.hero{row-gap:36px}.hero-mark{order:0}.hero-mark img{width:100%}}
+@media (prefers-reduced-motion:no-preference){.hero-mark{animation:hw-rise .9s cubic-bezier(.2,.7,.2,1) 1.2s both}.hero-mark img{animation:none}}
