@@ -187,3 +187,4 @@ footer{padding:30px 7vw;gap:20px;flex-direction:column}
 .hero h1{font-size:clamp(56px,7.5vw,112px)}
 .hero .actions{margin-top:64px}
 @media (max-width:900px){.hero h1{font-size:clamp(44px,12.5vw,80px)}.hero .actions{margin-top:48px}}
+.res-playoff{font-weight:800;letter-spacing:.6px;text-transform:uppercase;color:var(--red)!important}

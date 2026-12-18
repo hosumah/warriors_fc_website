@@ -33,7 +33,7 @@ const menu=document.querySelector('.menu');const nav=document.querySelector('.si
   for(const r of rows){
     if(r.type==='match'){
       const o=outcome(r);
-      html+=`<li class="res res-${o}"><span class="res-date">${short(r.date)}</span><span class="res-vs">Warriors FC vs ${esc(r.opponent)}${r.scorers?`<small>⚽ ${r.scorers.map(esc).join(' • ')}</small>`:''}${r.note?`<small>* ${esc(r.note)}</small>`:''}${r.forfeit?`<small>Win by forfeit — ${esc(r.opponent)} forfeited</small>`:''}</span><span class="res-score">${r.warriors}–${r.opponentScore}${r.note?'*':''}</span><span class="res-tag">${o}</span></li>`;
+      html+=`<li class="res res-${o}"><span class="res-date">${short(r.date)}</span><span class="res-vs">Warriors FC vs ${esc(r.opponent)}${r.scorers?`<small>⚽ ${r.scorers.map(esc).join(' • ')}</small>`:''}${r.playoff?`<small class="res-playoff">${esc(r.playoff)}</small>`:''}${r.note?`<small>* ${esc(r.note)}</small>`:''}${r.forfeit?`<small>Win by forfeit — ${esc(r.opponent)} forfeited</small>`:''}</span><span class="res-score">${r.warriors}–${r.opponentScore}${r.note?'*':''}</span><span class="res-tag">${o}</span></li>`;
     }else{
       html+=`<li class="res res-off"><span class="res-date">${short(r.date)}</span><span class="res-vs">${r.type==='bye'?'Bye week':'Games cancelled'}</span><span class="res-score">—</span><span class="res-tag">${r.type==='bye'?'BYE':'CXL'}</span></li>`;
     }

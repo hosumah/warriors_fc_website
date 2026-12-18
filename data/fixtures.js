@@ -10,5 +10,5 @@ window.WFC_FIXTURES = [
   { date: "2026-11-22", time: "20:30", home: "Mavericks FC",  away: "Warriors FC", venue: "Latrobe Park" },
   { date: "2026-11-29", time: "16:30", home: "Balto. Valors", away: "Warriors FC", venue: "Latrobe Park" },
   { date: "2026-12-06", time: "14:00", home: "Bridge Sports", away: "Warriors FC", venue: "Troy Park #2" },
-  { date: null, label: "Playoffs • Quarterfinals", venue: "Latrobe Park", note: "Date, time and opponent TBD • Semifinals Sun, Dec 20" }
+  { date: null, label: "Playoffs • Semifinals", venue: "Venue TBD", note: "Sun, Dec 20 • Time and opponent TBD" }
 ];

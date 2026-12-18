@@ -1,6 +1,7 @@
 // Weekly results. Add a new entry at the bottom each week; the page sorts newest first.
 // type: "match" | "bye" | "cancelled"
 // note: text shown with an asterisk after the score (e.g. an abandoned game).
+// playoff: text shown under the row in Season Results for playoff games.
 // forfeit: true marks a win awarded when the opponent forfeits.
 // For matches, "warriors" is Warriors FC's score and "opponent" is the other team's score.
 window.WFC_RESULTS = [
@@ -27,5 +28,7 @@ window.WFC_RESULTS = [
   { date: "2026-12-06", type: "match", opponent: "Bridge Sports", warriors: 1, opponentScore: 7, venue: "Troy Park #2",
     scorers: ["Lawan Usman"] },
   { date: "2026-12-13", type: "match", opponent: "Jessup FC", warriors: 5, opponentScore: 0,
-    scorers: ["Adeayo Gbadehan ×2", "Peter Gansallo ×2", "Bryson Baker"] }
+    scorers: ["Adeayo Gbadehan ×2", "Peter Gansallo ×2", "Bryson Baker"] },
+  { date: "2026-12-16", type: "match", label: "Playoff Quarterfinal", playoff: "Playoff Quarterfinal • #2 seed vs #7 seed", opponent: "Jessup FC", warriors: 6, opponentScore: 0, venue: "Troy Park",
+    scorers: ["Bryson Baker ×2", "Peter Gansallo", "Lawan Usman", "Seun Oyeneyin", "Hugo Palomo Saldivar"] }
 ];

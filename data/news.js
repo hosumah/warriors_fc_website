@@ -68,5 +68,13 @@ window.WFC_NEWS = [
       "Adeayo Gbadehan and Peter Gansallo each scored twice, and Bryson Baker added the fifth, as the Warriors put the heavy defeat of the week before firmly behind them.",
       "A clean sheet, five goals and a second-place finish: a strong way to close out the regular season.",
       "Victory Through Harmony."
+    ] },
+  { date: "2026-12-16", tag: "Playoffs • Quarterfinal", title: "Warriors FC rout Jessup FC, 6–0, to reach the semifinals.",
+    body: [
+      "On a cold Wednesday night at Troy Park, second-seeded Warriors FC beat seventh-seeded Jessup FC 6–0 in the playoff quarterfinals, and the game was effectively over before halftime.",
+      "Bryson Baker opened the scoring in the 14th minute. Peter Gansallo doubled the lead with a header in the 21st, and Lawan Usman made it 3–0 in the 24th.",
+      "The second half was a procession. Bryson got his second of the night with the fourth goal in the 67th minute. Seun Oyeneyin then scored his first goal for the club in the 74th, after the keeper had saved his penalty. Hugo Palomo Saldivar rounded off the scoring with the sixth in the 78th.",
+      "It was a statement performance against a side the Warriors had beaten 5–0 just three days earlier. The Warriors now move on to the semifinals.",
+      "Victory Through Harmony."
     ] }
 ];
